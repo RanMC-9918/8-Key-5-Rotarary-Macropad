@@ -1,0 +1,11 @@
+
+#pragma once
+
+#define USB_POLLING_INTERVAL_MS 1
+
+#define ENCODER_A_PINS { GP5, GP7, GP9, GP11, GP13 }
+#define ENCODER_B_PINS { GP6, GP8, GP10, GP12, GP14 }
+
+#define ENCODER_RESOLUTION 4
+
+#define DEBOUNCE 5
