@@ -3,7 +3,7 @@ title: "8 key 5 rotary Macropad"
 github: "https://github.com/RanMC-9918/8-Key-5-Rotarary-Macropad/tree/main"
 description: "Macropad to easily control media playback."
 created_at: "2026-12-13"
-total_time: "15h 42m"
+total_time: "22h 42m"
 ---
 
 # December 14, 2026: Finalized parts and found all footprints & symbols
@@ -52,3 +52,17 @@ I used the aligning tools in Kicad for the first time. I helped a lot with makin
 I finished designing the case. The big empty area at the top has holes that are only covered by 0.4mm of PLA to hopefully diffuse LEDS that will go under there. It has a 5deg tilt for ergonomics and so i have space to put the capacitors on the other side of the board.
 
 **Total time spent: 3h**
+
+# December 24, 2026: Fixed CAD problems and BOM
+<!-- fabricate:entry 7728 -->
+
+![](https://fabricate.hackclub-assets.com/e405d00989d3f249e5ff17b172b7bd6d674968b7b18f16d032cef7c3a626b6d8/image-png/image.png)
+
+Added a USB port hole.
+Flipped the capacitors and Raspberry Pi to give them more room to fit. 
+Added magnets to fix the plates together.
+Remade backplate with 10deg tilt.
+
+Found some parts that were cheaper on Aliexpress than on Mouser Digikey or Amazon.
+
+**Total time spent: 7h**
