@@ -2,7 +2,7 @@
 ## This macro pad has 8 Keyboard switches and 5 clicking Rotary Encoders
 It also has WS2812B LEDs that can display volume level and audio waveforms through Vial.
 
-<img width="1592" height="600" alt="image" src="https://github.com/user-attachments/assets/0cab709e-61ae-44f2-a27a-b1f83eded49a" />
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/0cab709e-61ae-44f2-a27a-b1f83eded49a" />
 
 
 Here is the case in CAD.
